@@ -55,7 +55,7 @@ import java.io.IOException;
 //    }
 //}
 
-@Component
+
 public class Okhttp implements CommandLineRunner {
     private final OkHttpClient okhttp = new OkHttpClient();
     private final ObjectMapper mapper = new ObjectMapper();
